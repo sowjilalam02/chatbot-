@@ -1,0 +1,5 @@
+node_modules/
+backend/.env
+backend/data/conversations.json
+.DS_Store
+*.log
